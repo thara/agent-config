@@ -1,0 +1,19 @@
+min_version = "2026.10.18"
+
+[settings.dotfiles]
+root = "."
+
+[dotfile_groups.claude]
+root = "claude"
+target = "~"
+mode = "symlink-each"
+
+[dotfile_groups.opencode]
+root = "opencode"
+target = "~"
+mode = "symlink-each"
+
+[dotfile_groups.herdr]
+root = "herdr"
+target = "~"
+mode = "symlink-each"

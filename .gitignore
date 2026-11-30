@@ -1,0 +1,13 @@
+.DS_Store
+*~
+*.sw[po]
+
+settings.local.json
+auth.json
+.credentials.json
+history.jsonl
+
+/mise.local.toml
+/mise.*.local.toml
+
+!/opencode/.config/opencode/opencode.json
