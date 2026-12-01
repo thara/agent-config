@@ -17,3 +17,8 @@ mode = "symlink-each"
 root = "herdr"
 target = "~"
 mode = "symlink-each"
+
+[dotfile_groups.codex]
+root = "codex"
+target = "~"
+mode = "symlink-each"

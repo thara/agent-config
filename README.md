@@ -39,8 +39,10 @@ find ~/.claude ~/.config/opencode ~/.config/herdr -type l ! -exec test -e {} \; 
 | `claude/`   | `~/.claude/` (CLAUDE.md, settings, agents, rules) |
 | `opencode/` | `~/.config/opencode/`                            |
 | `herdr/`    | `~/.config/herdr/`                               |
+| `codex/`    | `~/.claude/agents/`, `~/.config/opencode/agents/` (requires the `codex` CLI) |
 
-Each directory is one group in `mise.toml`. To deploy only some of them, create
+Each directory is one group in `mise.toml`. To deploy only some of them (for
+example, to skip `codex` where `codex` is not installed), create
 `mise.local.toml` (ignored by Git):
 
 ```toml
