@@ -28,7 +28,6 @@
     ],
     "deny": [
       "Bash(sudo:*)",
-      "Bash(rm -rf)",
       "Bash(git push --force *)",
       "Bash(git reset:*)",
       "Bash(git rebase:*)",

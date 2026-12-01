@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "instructions": [".claude/rules/*.md"],
+  "instructions": ["~/.claude/CHARACTER.md", "~/.claude/rules/*.md"],
   "permission": {
     "bash": {
       "*": "ask",
@@ -10,7 +10,8 @@
       "git log *": "allow",
       "grep *": "allow",
       "rg *": "allow",
-      "rm *": "deny",
+      "sudo *": "deny",
+      "git push --force *": "deny",
       "ssh *": "deny",
       "scp *": "deny",
       "nc *": "deny",
